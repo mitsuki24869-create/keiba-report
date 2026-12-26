@@ -1,4 +1,4 @@
-// 20261226101741
+// 20261226173112
 // 競馬AI レポート: オフラインで見るための service worker (keiba-publish が作る)
 const CACHE = "keiba-report";
 const PRECACHE = ["./", "./index.html", "./20261227/today.html", "./20261227/today_ana.html", "./20261227/uma.html", "./20261227/predict.html", "./20261227/blood.html", "./20261227/ai_ana.html", "./20261226/today.html", "./20261226/today_ana.html", "./20261226/uma.html", "./20261226/predict.html", "./20261226/blood.html", "./20261226/ai_ana.html", "./common/jockey_form.html", "./common/blood_summary.html"];
