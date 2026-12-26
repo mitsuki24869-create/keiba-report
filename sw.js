@@ -1,7 +1,7 @@
-// 20261219040635
+// 20261226101103
 // 競馬AI レポート: オフラインで見るための service worker (keiba-publish が作る)
 const CACHE = "keiba-report";
-const PRECACHE = ["./", "./index.html", "./20261219/today.html", "./20261219/today_ana.html", "./20261219/uma.html", "./20261219/predict.html", "./20261219/blood.html", "./20261219/ai_ana.html", "./20261205/today.html", "./20261205/today_ana.html", "./20261205/uma.html", "./20261205/predict.html", "./20261205/blood.html", "./20261205/ai_ana.html", "./common/jockey_form.html", "./common/blood_summary.html"];
+const PRECACHE = ["./", "./index.html", "./20261226/today.html", "./20261226/today_ana.html", "./20261226/uma.html", "./20261226/predict.html", "./20261226/blood.html", "./20261226/ai_ana.html", "./20261219/today.html", "./20261219/today_ana.html", "./20261219/uma.html", "./20261219/predict.html", "./20261219/blood.html", "./20261219/ai_ana.html", "./common/jockey_form.html", "./common/blood_summary.html"];
 self.addEventListener("install", e => {
   self.skipWaiting();
   e.waitUntil(caches.open(CACHE).then(c => Promise.all(PRECACHE.map(u =>
